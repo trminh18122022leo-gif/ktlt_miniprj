@@ -37,7 +37,7 @@ typedef struct {
     double failure_power;
 } LoadSpec;
 
-// Trang thai cam bien trong mo phong 
+// trang thai cam bien trong mo phong 
 typedef struct {
     int id;
     int load_index;
